@@ -16,10 +16,11 @@
 ### 💻 Desenvolvedor Full Stack em formação
 
 
-##### 👨‍💻 Tentando domar o JavaScript (e sendo domado às vezes)
-##### 🚀 Construindo projetos e evoluindo a cada commit
-##### 🐛 Caçador de bugs (e criador também)
-##### 😅 Funciona… não me pergunte como
-
+<p>
+👨‍💻 Tentando domar o JavaScript (e sendo domado às vezes)<br>
+🚀 Construindo projetos e evoluindo a cada commit<br>
+🐛 Caçador de bugs (e criador também)<br>
+😅 Funciona… não me pergunte como
+</p>
 
 ### 📈 Em busca da primeira oportunidade na área
